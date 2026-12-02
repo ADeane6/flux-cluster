@@ -23,7 +23,7 @@ spec:
       retries: 5
   values:
     image:
-      repository: ghcr.io/jorenn92/maintainerr
+      repository: ghcr.io/maintainerr/maintainerr
       tag: latest
     env:
       TZ: "Ireland/Dublin"
