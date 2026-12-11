@@ -21,3 +21,8 @@ cluster/testing
 export-configmap-envs.sh
 logs/
 tmp-kometa/
+# local-only infra notes (internal IPs/hosts)
+docs/home-assistant-setup.md
+docs/projects/
+CLAUDE.local.md
+
